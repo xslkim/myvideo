@@ -1,0 +1,220 @@
+[
+  {
+    "id": "p3_s01",
+    "first_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_01_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_01_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 dark epic Xianxia 3D cinema CG symmetrical wide establishing shot: centered against a colossal pale-yellow full moon framed by a swirling emerald-green supernatural cloud vortex and blood-orange horizon clouds above a purple sea of mist; jagged cyan-dark craggy Shushan mountain peaks linked by massive iron suspension chains across abysses, crowned at dead center by the ancient seven-story Demon-Locking Pagoda glowing faintly from within. IMAX dark fantasy CG.",
+    "last_prompt": "16:9 dark epic Xianxia 3D cinema CG closer wide shot pushing toward the Demon-Locking Pagoda against the giant full moon: the seven-story pagoda shudders violently as blinding cyan-white light cracks pierce out through every window and masonry seam, heavy iron suspension chains spanning the peaks whip and vibrate wildly, eerie green lightning arcing through the swirling emerald cloud vortex."
+  },
+  {
+    "id": "p3_s02",
+    "first_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_02_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_02_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 dark epic Xianxia 3D CG dramatic low-angle shot inside the cavernous subterranean vault of the Demon-Locking Pagoda: a colossal ancient bronze-and-red-stone Dragon-Coiled Pillar with a sculpted horned dragon head clutching a dark orb rises toward a coffered stone ceiling, flanked on both sides by gigantic ritual bronze greatswords wrapped in thick iron chains, lit from below by eerie crimson-orange blood-pool reflections.",
+    "last_prompt": "16:9 dark epic Xianxia 3D CG chaotic low-angle shot inside the exact same shaking pagoda vault: blinding fiery-red and white cracks rupture across the sculpted Dragon-Coiled Pillar as it tilts dangerously off its axis, massive iron chains binding the flanking giant ritual swords snap apart in showers of sparks, heavy stone blocks and dust cascading down from the fracturing coffered ceiling."
+  },
+  {
+    "id": "p3_s03",
+    "first_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_03_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_03_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 dark epic Xianxia 3D CG wide subterranean cavern shot: the snapped upper half of the colossal bronze Dragon-Coiled Pillar and a massive chained bronze greatsword plummet mid-air wrapped in dust plumes toward a churning, bubbling crimson blood pool spanning the dark rocky cavern floor below.",
+    "last_prompt": "16:9 dark epic Xianxia 3D CG visceral impact wide shot in the same subterranean cavern: the fallen colossal Dragon Pillar and giant chained bronze sword crash half-submerged into the crimson blood pool, sending towering waves of dark-red liquid, white corrosive steam, and rock debris splashing violently across the dark cavern rocks."
+  },
+  {
+    "id": "p3_s04",
+    "first_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_04_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_04_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_03_zhaolinger_pagoda_1798374764917.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg"
+    ],
+    "first_prompt": "16:9 dark epic Xianxia 3D CG elevated medium-wide shot inside the Pagoda Blood Pool: one dark iron-chained Dragon Pillar stands in the left foreground, a rectangular grey stone slab platform sits surrounded by bubbling crimson blood-water; wading right beside the stone platform edge, Li Xiaoyao in indigo-white robes desperately supports weakened pale Zhao Ling'er in simple white-blue inner robes while Lin Yueru in violet-white martial attire braces protectively beside them amidst falling rubble splashes.",
+    "last_prompt": "16:9 dark epic Xianxia 3D CG tense medium close-up at the edge of the grey stone platform in the crimson blood pool: Li Xiaoyao has heaved frail white-robed Zhao Ling'er half onto the stone platform edge with violet-robed Lin Yueru gripping beside them, when all three suddenly freeze and look straight upward in horror as a massive ominous dark shadow falls across their faces bathed in red liquid bounce-light."
+  },
+  {
+    "id": "p3_s05",
+    "first_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_05_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_05_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 dark epic Xianxia 3D CG straight-up vertical POV shot of the ancient nine-grid coffered stone cavern ceiling: the massive central square stone ceiling slab painted with a weathered traditional red-and-green eight-petal lotus mandala motif fractures completely loose from its surrounding dark stone frame in a shower of dust and gravel.",
+    "last_prompt": "16:9 dark epic Xianxia 3D CG terrifying high-angle falling-tracking shot looking downward past the plummeting multi-ton square lotus-painted stone ceiling slab as it hurtles down through the dark cavern air toward the grey stone platform and three tiny heroic figures huddled at its edge in the crimson blood pool below, intense falling motion blur."
+  },
+  {
+    "id": "p3_s06",
+    "first_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_06_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_06_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_03_zhaolinger_pagoda_1798374764917.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg"
+    ],
+    "first_prompt": "16:9 Square Enix level heartbreaking slow-motion close-up 3D Xianxia CG lit by crimson blood-pool glow under encroaching dark overhead shadow: Lin Yueru in violet-white silk robes steps protectively in front of Li Xiaoyao and frail Zhao Ling'er, turning her head back toward Xiaoyao with glistening tears on her eyelashes yet a tender selfless farewell smile on her lips, her palms glowing with soft violet qi pressed against Xiaoyao's chest to shove them away, tiny silver hair-bell suspended mid-swing.",
+    "last_prompt": "16:9 Square Enix level tragic climax 3D Xianxia CG frame: on the left Li Xiaoyao reaching his hand out in agonized grief is blown backward out of danger holding Zhao Ling'er over the red water, while on the right the colossal falling stone slab's pitch-black shadow plunges down engulfing Lin Yueru, leaving a fluttering lavender silk ribbon and a last bright glint on her tiny silver hair-bell catching crimson light before darkness closes in."
+  },
+  {
+    "id": "p3_s07",
+    "first_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_07_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_07_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 dark epic Xianxia 3D CG symmetrical wide exterior shot of the seven-story Demon-Locking Pagoda atop iron-chained cyan crags centered before the colossal pale-yellow full moon and swirling emerald-green and blood-orange storm vortex: a massive blinding cyan-white horizontal shockwave ring explodes outward from the middle of the pagoda across the sky as its top spire shatters.",
+    "last_prompt": "16:9 dark epic Xianxia 3D CG symmetrical wide exterior shot of the exact same Demon-Locking Pagoda against the giant full moon and emerald cloud vortex: dozens of brilliant white and eerie emerald-green demonic spirit light ribbons and energy streaks erupt wildly out of the shattering upper floors of the pagoda, spiraling and streaking dramatically across the full moon and night sky."
+  },
+  {
+    "id": "p3_s08",
+    "first_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_08_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_08_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 dark epic Xianxia 3D CG symmetrical wide exterior shot against the giant pale full moon and swirling emerald-orange clouds: the seven-story Demon-Locking Pagoda atop the iron-chained crag collapses floor-by-floor from top to bottom in massive billowing clouds of stone rubble and dust, exposing twisted internal structural pillars.",
+    "last_prompt": "16:9 dark epic Xianxia 3D CG haunting wide aftermath shot: the seven-story Demon-Locking Pagoda has completely collapsed into the purple mountain mist, leaving only four bare twisted skeletal core pillars protruding starkly from the chained mountain peak silhouetted against the giant pale-yellow full moon and swirling emerald-orange clouds, thin smoke drifting from the ruins."
+  },
+  {
+    "id": "p3_s09",
+    "depends_on": "p3_s08",
+    "copy_first_from": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_08_last.jpg",
+    "last_mode": "grayscale_copy",
+    "first_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_09_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\03_锁妖塔倒塌_月如绝响\\shot_09_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "Copied from p3_s08_last",
+    "last_prompt": "16:9 stark high-contrast pure black-and-white monochrome cinema wide shot of the exact same composition: all color completely drained away into grayscale, leaving the skeletal pillar ruins of the Demon-Locking Pagoda silhouetted against a white full moon, dark grey swirling clouds, and pale drifting mist."
+  },
+  {
+    "id": "p4_s01",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_01_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_01_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "first_prompt": "16:9 cinematic Eastern mythological 3D CG low-angle wide shot of drought-stricken Nanzhao: foreground of parched, deeply cracked dry riverbed earth and withered grass shimmering with heat haze under a scorching sun; in the midground rises a monumental ancient stepped bluestone Rain Prayer Altar encircled by carved dragon-totem pillars, where crimson-cloaked Saintess Zhao Ling'er ascends the stone stairs alone.",
+    "last_prompt": "16:9 cinematic Eastern mythological 3D CG elevated medium-wide shot behind Zhao Ling'er as she reaches the top central platform of the ancient carved bluestone Rain Prayer Altar; her vivid crimson white-fur-trimmed Saintess cloak and long loose raven-black hair sway gently in the dry hot wind, surrounded by five carved stone elemental pedestals and towering totem pillars overlooking parched brown valleys."
+  },
+  {
+    "id": "p4_s02",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_02_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_02_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "first_prompt": "16:9 cinematic Eastern mythological 3D CG 45-degree elevated wide shot of the stepped square bluestone Rain Prayer Altar surrounded by misty abyss totem pillars: crimson-cloaked Zhao Ling'er stands praying at the upper central altar while five elemental orbs begin glowing on surrounding stone pedestals—emerald-green Wind Orb, icy-cyan Water Orb, fiery-orange Fire Orb, golden-amber Earth Orb, and violet-pink Thunder Orb.",
+    "last_prompt": "16:9 cinematic Eastern mythological 3D CG 45-degree elevated wide shot of the exact same stone altar: glowing Nüwa runes light the stone floor as all five luminous translucent elemental orbs (green wind, blue water, orange fire, golden earth, violet thunder) have levitated high off their pedestals into the upper foreground air trailing shimmering vertical ribbons of elemental mist, illuminating crimson-cloaked Zhao Ling'er praying below."
+  },
+  {
+    "id": "p4_s03",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_03_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_03_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 cinematic Eastern mythological 3D CG upward-looking shot toward ancient carved stone pillars and sky dome: five glowing translucent elemental orbs—emerald green, icy cyan, fiery orange-red, golden amber, and electric violet—orbit in a wide pentagram circle high in the air, each orb swirling internally with living elemental energy and trailing colorful light ribbons.",
+    "last_prompt": "16:9 cinematic Eastern mythological 3D CG blinding celestial climax from the same upward viewpoint: the five spiraling elemental orbs collide and fuse at dead center into a single radiant golden-white sphere of divine creation energy, blasting prismatic god-rays and luminous halo flares outward across the entire sky frame."
+  },
+  {
+    "id": "p4_s04",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_04_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_04_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "first_prompt": "16:9 cinematic Eastern mythological 3D CG iconic front medium portrait of Zhao Ling'er against a bright sunny blue sky with white clouds and sun flare: loose raven-black hair flowing, vivid red teardrop vermilion mark between eyebrows, lavender diamond-brocade inner top under her bright crimson ceremonial cloak trimmed with fluffy snow-white fur, emerald-green jade bangle on right wrist, both arms crossed gracefully over her chest with hands forming sacred lotus mudras, serene solemn gaze.",
+    "last_prompt": "16:9 cinematic Eastern mythological 3D CG locked front medium portrait of Zhao Ling'er holding her exact crossed-arm sacred mudra pose steady as rising storm wind blows her loose raven-black hair sideward; behind her, the sunny blue sky has been completely overtaken by billowing dark charcoal thunderclouds rolling in, while a soft icy-blue divine aura begins glowing around her bright crimson white-fur-trimmed cloak."
+  },
+  {
+    "id": "p4_s05",
+    "depends_on": "p4_s04",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_05_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_05_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p4_s04_last_ready.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "first_prompt": "16:9 cinematic Eastern mythological 3D CG medium close-up of Zhao Ling'er before dark storm clouds: radiant violet-white divine starlight sparks ignite at the fingertips of both her crossed mudra hands over her chest, illuminating the fluffy snow-white fur collar of her crimson cloak, her emerald jade wrist bangle, and her pure serene face framed by a glowing icy-cyan aura.",
+    "last_prompt": "16:9 cinematic Eastern mythological 3D CG extreme close-up on Zhao Ling'er's serene face: vivid red vermilion teardrop mark glowing softly between her eyebrows, her long eyelashes resting gently closed in deep compassionate prayer, porcelain skin with warm divine subsurface glow, strands of silky raven-black hair framing her cheeks and white fur collar edge softly blurred at bottom."
+  },
+  {
+    "id": "p4_s06",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_06_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_06_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 cinematic 3D CG macro photography shot: a single crystal-clear luminous raindrop falls vertically through dim stormy air just inches above parched, deeply cracked yellow-brown earth scattered with broken weathered blue-grey stone tiles, hyper-detailed dry soil grains and shallow depth of field.",
+    "last_prompt": "16:9 cinematic 3D CG macro close-up of the exact same cracked earth amidst broken blue-grey stone tiles: the soil around the central fissure is now moistened rich dark brown, and three vibrant emerald-green blades of tender new grass glistening with tiny dewdrops have miraculously sprouted up and unfurled gracefully out of the earth crack."
+  },
+  {
+    "id": "p4_s07",
+    "depends_on": "p4_s04",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_07_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_07_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p4_s04_last_ready.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "first_prompt": "16:9 cinematic Eastern mythological 3D CG front medium portrait of Zhao Ling'er with eyes serenely closed and arms crossed over chest in sacred mudra (emerald bangle on right wrist, red vermilion brow mark); a brilliant jagged bolt of silver-violet lightning forks across the dark thunderclouds behind her, illuminating her bright crimson white-fur-trimmed cloak and cyan divine aura as the first heavy raindrops streak down.",
+    "last_prompt": "16:9 cinematic Eastern mythological 3D CG front medium portrait of Zhao Ling'er praying with closed eyes and crossed-arm mudras amidst a torrential life-giving downpour: dense sheets of rain streak through the dark stormy sky, splashing into fine luminous mist droplets off her cyan aura and bright crimson white-fur cloak, damp strands of black hair clinging gently to her peaceful porcelain face."
+  },
+  {
+    "id": "p4_s08",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_08_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_08_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 cinematic Eastern 3D CG high-altitude aerial bird's-eye view over a parched Nanzhao canyon valley in pouring rain: dense rain sheets wash over barren reddish-brown cliffs, scorched dry dirt slopes, a winding yellow dirt trail, and two rustic wooden plank bridges spanning a dried-out rocky creek ravine.",
+    "last_prompt": "16:9 cinematic Eastern 3D CG high-altitude aerial bird's-eye view gliding along the exact same Nanzhao valley as the rain softens: miraculous transformation has swept the land—lush vibrant emerald-green grass meadows now blanket all hills and cliffs, while crystal-clear turquoise streams foam and rush joyfully beneath the two rustic wooden plank bridges along the winding dirt trail."
+  },
+  {
+    "id": "p4_s09",
+    "depends_on": "p4_s08",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_09_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_09_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p4_s08_last_ready.jpg"
+    ],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 cinematic Eastern 3D CG sunlit aerial bird's-eye view over the revitalized emerald-green Nanzhao valley right as the rain stops: warm golden sunbeams break onto the wet green grass meadows, winding dirt path, and rushing turquoise creeks beneath two rustic wooden plank bridges, wisps of white morning mist beginning to rise, corner of a white wooden palisade village fence visible at top right.",
+    "last_prompt": "16:9 cinematic Eastern 3D CG serene wide aerial shot of the revitalized Nanzhao landscape: traditional wooden gatehouse and white timber palisade walls of the Miao tribal village nestled at upper right, lush emerald-green hills, clear rushing turquoise streams under wooden plank bridges, dreamy ribbons of white post-rain mist floating gently over the valley as white egrets glide below."
+  },
+  {
+    "id": "p4_s10",
+    "first_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_10_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\04_祈雨仪式_五灵甘霖\\shot_10_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "first_prompt": "16:9 cinematic Eastern mythological 3D CG medium close-up on the wet bluestone Rain Prayer Altar bathed in golden post-rain sunlight, a soft luminous rainbow arcing across misty emerald mountains in the background; Zhao Ling'er lowers her hands gracefully, crystal raindrops sparkling on the fluffy white fur trim of her vivid crimson cloak, loose black hair slightly damp, eyes still softly closed.",
+    "last_prompt": "16:9 cinematic Eastern mythological 3D CG breathtaking close-up portrait of Zhao Ling'er in warm golden sunlight against the misty rainbow valley: golden rim-light on her damp raven-black hair, red vermilion brow mark vivid, crystal droplets on her white fur crimson cloak collar, her clear luminous eyes now gently open gazing out over the revitalized land with a pure, tender smile of relief and grace."
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "id": "p1_s01",
+    "first_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_01_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_01_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "first_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG movie frame. Foreground left over-the-shoulder view of young Li Xiaoyao peeking quietly from behind a weathered broken wooden lattice door of an abandoned dilapidated Mountain God Temple with missing roof tiles. Midground wet dirt clearing and winding mountain path flanked by misty bamboo forest under cold silver moonlight; in the far path approaches Wine Sword Immortal in greyish-cyan robe carrying a huge reddish-brown wine gourd.",
+    "last_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG medium-wide shot in the moonlit dirt clearing outside the broken Mountain God Temple. Wine Sword Immortal Situ Zhong stands unsteadily in the center clearing with a charismatic drunken grin and rosy cheeks, right hand raised casually, left hand resting on the golden rope of his large reddish-brown wine gourd, dilapidated temple wooden window softly visible at background left under silver moonlight."
+  },
+  {
+    "id": "p1_s02",
+    "first_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_02_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_02_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p1_s01_last_1798374882583.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "first_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG medium close-up at night outside the dilapidated Mountain God Temple. Wine Sword Immortal tilts his head far back holding his oversized reddish-brown calabash wine gourd with both hands, gulping crystal-clear wine heartily; shimmering wine droplets splash and trickle down his dark stubble and jawline catching silver moonlight, greyish-cyan linen sleeves billowing slightly, blurred broken temple and misty bamboo behind him.",
+    "last_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG medium-wide shot outside the broken Mountain God Temple at night. Wine Sword Immortal stands tall and centered with arms slightly spread, drunken expression instantly transformed into razor-sharp swordmaster focus with piercing heroic eyes, white cloth headband and greyish-cyan Daoist robe whipping in a sudden wind gust, bronze sword still sheathed on his back; on the dirt ground two meters to his right lies the tossed empty reddish-brown wine gourd rolling in a small puff of dust."
+  },
+  {
+    "id": "p1_s03",
+    "first_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_03_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_03_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "first_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG full-body shot at night outside the dilapidated temple, Wine Sword Immortal forming a two-finger Daoist sword mudra before his chest; his ancient bronze longsword hovers vertically tip-up above his head glowing with icy-blue sword qi, tossed wine gourd resting on dirt to the right.",
+    "last_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG dynamic full shot at night, Wine Sword Immortal lunging sideways pointing his sword-fingers outward; radiant cyan-white shockwave ripples burst under his feet while the flying sword sweeps horizontally trailing a blazing sapphire-blue crescent arc of sword-fire plasma."
+  },
+  {
+    "id": "p1_s04",
+    "first_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_04_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_04_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p1_s03_last_final.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "first_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG dramatic low-angle wide shot at night outside the dilapidated Mountain God Temple. Multiple towering vertical pillars of cyan-blue celestial sword energy descend from the dark night sky onto Wine Sword Immortal (no gourd on back, gourd lying on right dirt), enveloping him inside a blinding swirling sphere of cyan-white plasma light; pebbles and fallen bamboo leaves levitate off the dirt ground, lighting the broken temple roof.",
+    "last_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG high-drama wide shot outside the broken Mountain God Temple at night. The cyan sphere has burst outward as Wine Sword Immortal thrusts his right sword-fingers forward; across the dirt foreground in front of him, a colossal golden sword-wave slash has cleaved the earth open into a jagged smoking cross-shaped fissure glowing with golden embers, sparks, and rising smoke, reddish-brown wine gourd lying on the dirt to the right."
+  },
+  {
+    "id": "p1_s05",
+    "first_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_05_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_05_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "Existing frame",
+    "last_prompt": "Existing frame"
+  },
+  {
+    "id": "p1_s06",
+    "first_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_06_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_06_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p1_s05_last_1798374889477.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "first_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG elevated 35-degree wide shot outside the dilapidated Mountain God Temple at night. Wine Sword Immortal raises his right sword-hand high overhead ready to strike down; the symmetrical circular halo of sixteen floating luminous swords above him blazes with intense electric-blue vertical light beams ready to plummet, illuminating the smoking earth fissure, young Li Xiaoyao by the temple door, and the brown wine gourd on the right dirt.",
+    "last_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG elevated 35-degree wide shot of the exact same moonlit temple clearing. Wine Sword Immortal crouches in a powerful martial stance pointing his right sword-fingers down at the center while all sixteen glowing longswords now stand embedded vertically in a wide symmetrical circular ring in the dirt ground all around him, sword hilts vibrating with residual blue lightning sparks as a circular shockwave of dust billows outward."
+  },
+  {
+    "id": "p1_s07",
+    "first_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_07_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_07_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "first_prompt": "Existing frame",
+    "last_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG iconic low-angle medium-full shot silhouetted against the bright full moon breaking through night clouds behind him. Wine Sword Immortal balances effortlessly on one foot atop the pommel of the single vertically hovering bronze flying sword in mid-air, both arms spread wide in carefree Daoist grace with greyish-cyan robes and white headband fluttering in the night breeze; below on the dirt clearing are the ring of sixteen empty sword-marks and the brown wine gourd."
+  },
+  {
+    "id": "p1_s08",
+    "first_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_08_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\01_酒剑仙_山神庙授剑\\shot_08_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p1_s05_last_1798374889477.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg"
+    ],
+    "first_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG medium-wide shot outside the dilapidated Mountain God Temple at night. Wine Sword Immortal stands calmly back on the dirt clearing holding his large reddish-brown wine gourd by its golden rope while his glowing bronze flying sword hovers vertically behind his shoulder aligned straight above the mouth of his back scabbard about to slide in; in the background temple entrance young Li Xiaoyao watches awe-struck.",
+    "last_prompt": "16:9 Unreal Engine 5.5 photorealistic 3D Xianxia CG poetic wide establishing shot bathed in silver moonlight outside the broken Mountain God Temple. Young Li Xiaoyao (high ponytail with twin cyan-white ribbons, indigo-white martial vest) now stands alone in the center of the dirt clearing beside the sword fissure and ring of sixteen sword-marks, gazing up the misty bamboo mountain path where in the far foggy distance Wine Sword Immortal with his big brown wine gourd slung on his back walks away waving one casual farewell hand without turning back."
+  },
+  {
+    "id": "p2_s01",
+    "first_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_01_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_01_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p2_s03_last_1798374915237.jpg"
+    ],
+    "first_prompt": "Existing frame",
+    "last_prompt": "16:9 cinematic Eastern Xianxia 3D CG wide aerial tracking shot. The giant flying reddish-brown calabash wine gourd bound with braided golden rope has leveled out high in the clear blue-gold dawn sky soaring smoothly from right to left above a boundless white cloud sea and distant misty blue-green mountain ridges; Wine Sword Immortal stands tall at the narrow front tip with hands clasped behind his back, while Li Xiaoyao and Lin Yueru sit closely together straddling the large round rear bulb, trailing wisps of golden wind vapor."
+  },
+  {
+    "id": "p2_s02",
+    "first_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_02_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_02_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p2_s03_last_1798374915237.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg"
+    ],
+    "first_prompt": "16:9 cinematic Eastern Xianxia 3D CG side-profile medium tracking shot in mid-air above a sea of white clouds, flying right-to-left. Clear close view of the three heroes aboard the giant flying reddish-brown wine gourd: at the narrow front tip stands Wine Sword Immortal Situ Zhong effortlessly poised with hands clasped behind his back, greyish-cyan Daoist robe and white headband streaming backward in the gale; seated straddling the large rear bulb behind him, young Li Xiaoyao in indigo-white robes grips the braided golden waist-rope tightly with one hand while shielding Lin Yueru in violet-white silk martial robes beside him, hair ribbons whipping wildly in the wind.",
+    "last_prompt": "16:9 cinematic Eastern Xianxia 3D CG closer mid-air tracking shot on the same flying giant brown wine gourd above the cloud sea. A high-altitude wind current slightly banks the gourd: Lin Yueru leans securely against Li Xiaoyao's shoulder with her tiny silver hair-bell glinting in the dawn sun while Xiaoyao holds the golden rope steadfastly exchanging a warm reassuring look with her; at the front bow, Wine Sword Immortal remains unshaken with a calm knowing half-smile gazing ahead toward distant misty stone spires emerging on the left horizon."
+  },
+  {
+    "id": "p2_s03",
+    "first_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_03_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_03_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "Existing frame",
+    "last_prompt": "Existing frame"
+  },
+  {
+    "id": "p2_s04",
+    "first_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_04_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_04_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "Existing frame",
+    "last_prompt": "Existing frame"
+  },
+  {
+    "id": "p2_s05",
+    "first_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_05_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_05_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "Existing frame",
+    "last_prompt": "16:9 cinematic Eastern Xianxia 3D CG dramatic exit shot at the mouth of the snowy mountain gorge. Dark snow-dusted granite cliff walls recede into silhouette at the far left and right edges of the frame as the flying giant reddish-brown wine gourd carrying Wine Sword Immortal, Li Xiaoyao, and Lin Yueru bursts forward into a dazzling expanse of warm golden celestial god-rays, floating spiritual light motes, and parted clouds."
+  },
+  {
+    "id": "p2_s06",
+    "first_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_06_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\02_飞往蜀山_御风乘葫\\shot_06_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p2_s03_last_1798374915237.jpg"
+    ],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 breathtaking Eastern Xianxia 3D CG epic panoramic reveal of Mount Shushan sect. Emerging at foreground left, the giant flying brown wine gourd carrying the three figures overlooks a magnificent cluster of snow-and-pine immortal peaks floating above a golden sea of clouds—ancient Daoist cliffside palace pavilions with upturned eaves, hundred-meter sky waterfalls, suspension bridges, and tiny silver sword-light streaks of disciples flying between peaks.",
+    "last_prompt": "16:9 cinematic Eastern Xianxia 3D CG wide panoramic shot panning slightly right and higher over Mount Shushan. The giant flying brown wine gourd now glides gently downward in the midground toward a grand white-jade Daoist temple plaza on the main Shushan peak; while far on the distant right horizon beyond the sunlit peaks, ominous dark emerald-green storm clouds swirl around a lone iron-chained crag crowned by the tiny dark seven-story silhouette of the Demon-Locking Pagoda."
+  }
+]

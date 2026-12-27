@@ -1,0 +1,151 @@
+[
+  {
+    "id": "p5_s01",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_01_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_01_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "first_prompt": "16:9 Square Enix Visual Works & Blizzard cinematic trailer quality 3D Xianxia CG at night outside a dilapidated Mountain God Temple: foreground left silhouette of young Li Xiaoyao peeking from behind a broken wooden lattice door; in the moonlit dirt clearing, Wine Sword Immortal in greyish-cyan Daoist robe tilts his head back gulping wine from an oversized reddish-brown calabash gourd, wine droplets catching silver moonlight amidst volumetric mist.",
+    "last_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG medium-full shot in the same moonlit temple clearing: Wine Sword Immortal stands centered in razor-sharp martial focus clasping a two-finger sword mudra before his chest while his tossed brown wine gourd rests on the dirt to the right; his ancient bronze longsword hovers vertically above his head blazing with icy-blue sword energy as cyan shockwave ripples expand under his boots."
+  },
+  {
+    "id": "p5_s02",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_02_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_02_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "first_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG dramatic wide shot outside the broken Mountain God Temple at night: a newly cleaved jagged fissure glows with golden embers and smoke across the dirt foreground as Wine Sword Immortal spreads both arms wide, sending his single blazing silver-blue flying sword soaring high above his head while young Li Xiaoyao watches from the temple steps.",
+    "last_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG heroic low-angle shot in the same clearing: Wine Sword Immortal poised amidst swirling wind behind the smoking earth fissure while sixteen luminous silver-blue flying swords form a symmetrical rotating circular halo high above him, tips pointing straight down crackling with blue sword-lightning, brown wine gourd on dirt at right."
+  },
+  {
+    "id": "p5_s03",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_03_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_03_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_01_jiujianxian_1798374623811.jpg"
+    ],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG wide shot at night outside the broken temple: sixteen glowing longswords stand embedded vertically in a wide circle in the dirt clearing blasting dust outward, while at the center Wine Sword Immortal balances effortlessly on one foot atop a vertically hovering bronze flying sword with arms spread wide under bright moonlight.",
+    "last_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG upward whip-tilt into the sky above misty treetops: trails of golden firefly sword-motes spiral upward into thick dark night clouds as a brilliant silver-blue sword beam pierces straight through the cloud ceiling, revealing the first golden dawn rays of a high-altitude sea of clouds."
+  },
+  {
+    "id": "p5_s04",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_04_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_04_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p2_s03_last_1798374915237.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg"
+    ],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG dynamic aerial side-tracking shot high above a sea of clouds and jagged granite mountain spires: riding a giant flying reddish-brown calabash wine gourd tied with braided golden rope, Wine Sword Immortal stands poised at the front tip hands behind back while Li Xiaoyao and Lin Yueru sit closely together on the rear bulb holding the golden rope, robes and hair ribbons streaming in the wind with white cranes gliding in background.",
+    "last_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG over-the-shoulder aerial wide shot from behind the flying giant brown wine gourd carrying Wine Sword Immortal, Li Xiaoyao, and Lin Yueru, hurtling across the white cloud sea straight toward a colossal snow-capped mountain range and a narrow misty V-shaped alpine pass ahead."
+  },
+  {
+    "id": "p5_s05",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_05_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_05_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\p2_s03_last_1798374915237.jpg"
+    ],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG dramatic aerial reveal exiting a snowy cliff pass: the flying giant brown wine gourd carrying the three figures banks at foreground left as the sky ahead darkens supernaturally into twilight—revealing across iron-chained Shushan crags the ominous seven-story Demon-Locking Pagoda framed against a rising giant pale full moon and swirling emerald-green storm vortex.",
+    "last_prompt": "16:9 Square Enix Visual Works dark epic 3D Xianxia CG symmetrical wide shot of the seven-story Demon-Locking Pagoda atop chained cyan crags centered before the colossal pale full moon and swirling emerald-orange vortex clouds above purple mist, violent tremors shaking the heavy iron suspension chains as blinding cyan cracks of energy pierce out from inside the pagoda."
+  },
+  {
+    "id": "p5_s06",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_06_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_06_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_03_zhaolinger_pagoda_1798374764917.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg"
+    ],
+    "first_prompt": "16:9 Square Enix Visual Works dark epic 3D Xianxia CG wide subterranean vault shot inside the Pagoda base: a colossal fracturing bronze Dragon-Coiled Pillar and giant chained ritual sword snap and fall toward a boiling crimson blood pool below, while beside a central grey stone platform Li Xiaoyao supports frail white-robed Zhao Ling'er with violet-robed Lin Yueru guarding beside them.",
+    "last_prompt": "16:9 Square Enix Visual Works dark epic 3D Xianxia CG intense medium shot at the blood-pool stone platform amidst splashing crimson waves: directly above the three heroes, a massive square stone ceiling block painted with an ancient red-green lotus mandala breaks free and plummets straight down, casting a terrifying shadow across Li Xiaoyao, Zhao Ling'er, and Lin Yueru looking up in shock."
+  },
+  {
+    "id": "p5_s07",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_07_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_07_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_03_zhaolinger_pagoda_1798374764917.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_05_linyueru_1798374632518.jpg",
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_04_lixiaoyao_1798374651345.jpg"
+    ],
+    "first_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG emotional slow-motion close-up lit by crimson bounce-light: Lin Yueru in violet-white silk robes turns back toward Li Xiaoyao with teardrops glistening on her eyelashes and a tender selfless farewell smile, her palms glowing with soft violet qi pushing Xiaoyao and Ling'er away, tiny silver hair-bell suspended mid-air.",
+    "last_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG heartbreaking climax frame: Li Xiaoyao reaching out in anguish is propelled backward out of reach holding Ling'er on the left, while on the right the falling stone ceiling block's pitch-black shadow engulfs Lin Yueru completely, only a fluttering lavender ribbon and one last glint of her tiny silver hair-bell visible before darkness closes."
+  },
+  {
+    "id": "p5_s08",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_08_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_08_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 Square Enix Visual Works dark epic 3D Xianxia CG wide exterior shot: dozens of white and emerald spirit light streaks spiral out of the shattering seven-story Demon-Locking Pagoda against the giant full moon as the tower crumbles floor-by-floor into billowing ash and dust.",
+    "last_prompt": "16:9 stark high-contrast pure black-and-white monochrome cinema shot of the skeletal pillar ruins of the collapsed Demon-Locking Pagoda under the white moon; drifting grey-white ash particles float into the dark close foreground where one central luminous droplet condenses and gleams like pure crystal water."
+  },
+  {
+    "id": "p5_s09",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_09_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_09_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 Square Enix Visual Works mythological 3D Xianxia CG elevated wide shot of the ancient carved bluestone Rain Prayer Altar: Zhao Ling'er in her vivid crimson snow-white-fur-trimmed Saintess cloak prays at center while five glowing elemental orbs (emerald green, icy cyan, fiery orange, golden amber, electric violet) rise from stone pedestals trailing luminous ribbons.",
+    "last_prompt": "16:9 Square Enix Visual Works mythological 3D Xianxia CG upward celestial shot above the stone altar pillars: the five spiraling elemental orbs collide and fuse high in the sky into one blinding golden-white sphere of divine creation light radiating prismatic god-rays across the heavens."
+  },
+  {
+    "id": "p5_s10",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_10_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_10_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "first_prompt": "16:9 Square Enix Visual Works mythological 3D Xianxia CG iconic front medium portrait of Zhao Ling'er as dark storm clouds roll over the blue sky behind her: loose raven-black hair flowing, red vermilion brow mark, emerald jade bangle on right wrist, bright crimson white-fur-trimmed cloak, arms crossed over chest forming sacred lotus mudras with violet-white sparks at her fingertips and cyan divine aura.",
+    "last_prompt": "16:9 Square Enix Visual Works mythological 3D Xianxia CG extreme close-up on Zhao Ling'er's serene face before dark thunderclouds: red vermilion brow mark glowing softly, long eyelashes resting gently closed in compassionate prayer as the very first crystal raindrop streaks softly down in the blurred foreground."
+  },
+  {
+    "id": "p5_s11",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_11_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_11_last.jpg",
+    "first_refs": [],
+    "last_extra_refs": [],
+    "first_prompt": "16:9 Square Enix Visual Works cinematic 3D CG macro ground shot: three vibrant emerald-green blades of tender grass glistening with dewdrops sprout freshly out of a rain-moistened crack in parched earth amidst broken blue-grey stone tiles as heavy crystal raindrops splash around them.",
+    "last_prompt": "16:9 Square Enix Visual Works cinematic 3D CG sweeping high-altitude aerial view over the Nanzhao valley as heavy rain softens and golden sunbeams break through: vibrant emerald-green meadows blanket the hills and cliffs while crystal-clear turquoise streams rush joyfully beneath two rustic wooden plank bridges."
+  },
+  {
+    "id": "p5_s12",
+    "first_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_12_first.jpg",
+    "last_dst": "d:\\myvideo\\cg_frames\\05_宿命四章_史诗合集\\shot_12_last.jpg",
+    "first_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "last_extra_refs": [
+      "C:\\Users\\xsl\\.gemini\\antigravity\\brain\\3a5c7e83-6749-4445-8b08-9c5323ac880b\\char_02_zhaolinger_saintess_1798374635955.jpg"
+    ],
+    "first_prompt": "16:9 Square Enix Visual Works cinematic 3D Xianxia CG serene wide post-rain vista: white morning mist rises from emerald valleys, clear turquoise streams, and a timber-palisade Miao village below while a luminous rainbow arcs across the mountains behind the wet stone altar where crimson-cloaked Zhao Ling'er stands bathed in golden sunlight.",
+    "last_prompt": "16:9 Square Enix Visual Works masterpiece 3D Xianxia CG final close-up portrait bathed in golden sunbeams with rainbow mist softly blurred behind: crystal raindrops sparkle on the fluffy white fur collar of Zhao Ling'er's crimson cloak as she gently opens her clear luminous eyes looking out with a pure, timeless, compassionate smile amidst drifting golden light motes."
+  }
+]
